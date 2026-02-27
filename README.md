@@ -1,0 +1,1 @@
+Run the powershell script from wherever you like, it will try and find your game install directory from whatever archive game you select. If found it will dedupe the maps and copy them into a folder called archive, located wherever you run the script from.
