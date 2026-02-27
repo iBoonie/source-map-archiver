@@ -97,7 +97,7 @@ if (-not $archiveMaps) {
     return
 }
 
-$destDir  = Join-Path $PSScriptRoot "archive"
+$destDir  = Join-Path $PSScriptRoot "archive/${game}/maps/"
 if (-not (Test-Path $destDir)) {
     New-Item $destDir -ItemType Directory | Out-Null
 }
